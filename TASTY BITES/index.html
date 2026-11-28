@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasty Bites - Food Delivery</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #fffaf4;
+            color: #222;
+        }
+
+        header {
+            background: #222;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        header h2 {
+            color: orange;
+        }
+
+        nav a {
+    color: #D4AF37;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+    
+        .hero {
+        text-align: center;
+        padding: 100px 20px;
+        background: linear-gradient(135deg, #3b1f14,
+        #8b4513);
+        color: white;
+        border-radius: 18px;
+        margin: 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: bold;
+            margin-botton: 20px;
+            color: #ffffff;
+        }
+
+        .hero p {
+        margin-bottom: 25px;
+        font-size: 18px;
+        line-height: 1.7;
+        color: #f5e6d8;
+        }
+
+        button {
+            background: orange;
+            color: white;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .menu {
+            padding: 50px 8%;
+            text-align: center;
+        }
+
+        .foods {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 30px 15px;
+        }
+
+        .food {
+            background: #ffffff;
+            width: 250px;
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .food:hover {
+            transform: translateY( -5px);
+        }
+
+        .food img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .food h3 {
+            margin: 12px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #4b2a1b;
+        }
+
+        .food p {
+            margin-bottom: 12px;
+            font-size: 18px;
+            font-weight:bold;
+            color: #D4AF37;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+
+/* Your other website CSS stays here */
+
+.checkout {
+    background: #ffffff;
+    width: 90%;
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    
+}
+.checkout h2 {
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    color: #4b2a1b;
+    margin-button: 20px;
+}
+
+.checkout input,
+.checkout textarea {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    box-sizing: border-box;
+    outline: none
+}
+
+.checkout input:focus {
+    border: 2px solid #D4AF37;
+    background-color: #ffffff;
+    box-shadow: 0 0 5px rgba(212, 175, 55, 0.3);
+}
+
+.checkout button {
+    width: 100%;
+    padding: 15px;
+    background: orange;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+button {
+    background-color: #ff6b00;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #cc5500;
+    transform: scale(1.05);
+}
+.foods {
+    background: white;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.foods img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    border-radius: 15px;
+    margin: 0 auto;
+}
+
+.foods img:hover {
+    transform: scale(1.04);
+}
+header {
+    background: linear-gradient(135deg, #2b160d, #4b2a1b);
+    color: #D4AF37;
+    text-align: center;
+    padding: 35px 15px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 12px;
+}
+
+footer h3 {
+    color: #ff6b00;
+    font-size: 24px;
+}
+
+footer p {
+    margin: 10px;
+}
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 12px;
+}
+
+footer h3 {
+    color: #ff6b00;
+    font-size: 24px;
+}
+
+footer p {
+    margin: 10px;
+}
+@media screen and (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .foods {
+     width: 250px;
+max-width: 100%;
+margin: 10px;
+box-sizing: border-box;   
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    button {
+        width: auto;
+        padding: 12px 16px;
+        background-color: #D4AF37;
+        color: #2b160d;
+        border: none;
+        border-radius: 25px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background-color: #2b160d;
+        color: #D4AF37;
+        transform: scale(1.04);
+    }
+
+    input {
+        width: 90%;
+        max-width: 100%;
+    }
+
+    footer {
+        padding: 20px 10px;
+    }
+}
+.hero button {
+    background-color: #d4AF37 !important;
+    color: #2b160d !important;
+    padding: 15px 35px;
+    border:none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+
+}
+.hero button:hover {
+    bacground-color: #FFD700 !important;
+    COLOR: #2b160d !important;
+    transform: scale(1.05);
+}
+.footer {
+    background: linear-gradient(135deg, #2b160d, #4b2a1b);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 40px;
+}
+
+.footer h2 {
+    color: #D4AF37;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.footer h3 {
+    color: #D4AF37;
+    margin-top: 20px;
+}
+
+.footer p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.footer .copyright {
+    border-top: 1px solid #8b6b4a;
+    margin-top: 25px;
+    padding-top: 15px;
+}
+.why-us {
+    text-align: center;
+    padding: 40px 20px;
+    background: #fffaf4;
+}
+
+.why-us h2 {
+    color: #4b2a1b;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.benefits {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.benefit {
+    background: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.benefit h3 {
+    color: #D4AF37;
+}
+
+.benefit p {
+    color: #444;
+    line-height: 1.6;
+}
+.reviews {
+    text-align: center;
+    padding: 40px 20px;
+    background: #ffffff;
+}
+
+.reviews h2 {
+    color: #4b2a1b;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.review-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.review-card {
+    background: #fffaf4;
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.review-card h3 {
+    color: #D4AF37;
+    font-size: 22px;
+}
+
+.review-card p {
+    color: #444;
+    line-height: 1.6;
+}
+.social-links {
+    margin-top: 25px;
+}
+
+.social-links h3 {
+    color: #D4AF37;
+    margin-bottom: 15px;
+}
+
+.social-links a {
+    display: inline-block;
+    color: #D4AF37;
+    text-decoration: none;
+    border: 1px solid #D4AF37;
+    padding: 10px 18px;
+    margin: 5px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: #D4AF37;
+    color: #2b160d;
+}
+.back-to-top {
+    display: block;
+    margin: 25px auto;
+    background: #D4AF37;
+    color: #2b160d;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.back-to-top:hover{
+   background: #2b160d;
+   color:#D4AF37; 
+}
+.food-search {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.food-search h2 {
+    color: #4b2a1b;
+    margin-bottom: 20px;
+}
+
+.food-search input {
+    width: 90%;
+    max-width: 450px;
+    padding: 15px;
+    border: 2px solid #D4AF37;
+    border-radius: 25px;
+    font-size: 16px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.food-search input:focus {
+    box-shadow: 0 0 8px rgba(212, 175, 55, 0.4);
+}
+.categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 15px;
+}
+
+.categories button {
+    background: #2b160d;
+    color: #D4AF37;
+    padding: 12px 20px;
+    border: 2px solid #D4AF37;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.categories button:hover {
+    background: #D4AF37;
+    color: #2b160d;
+}
+
+.sort-foods {
+    text-align: center;
+    margin: 25px auto;
+}
+
+.sort-foods label {
+    font-weight: bold;
+    color: #2b160d;
+    margin-right: 10px;
+}
+
+.sort-foods select {
+    padding: 12px;
+    border: 2px solid #D4AF37;
+    border-radius: 10px;
+    background: white;
+    color: #2b160d;
+    font-size: 15px;
+    cursor: pointer;
+}
+.checkout h3 {
+    color: #2b160d;
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+#grand-total {
+    color: #D4AF37;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.order-tracking {
+    background: #fff;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 600px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.order-tracking h2 {
+    color: #5C2E0B;
+    margin-bottom: 10px;
+}
+
+.tracking-step {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+    margin: 10px 0;
+    background: #f8f5ef;
+    border-radius: 8px;
+}
+
+.tracking-step span {
+    background: #D4AF37;
+    color: #fff;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.tracking-step p {
+    margin: 0;
+    color: #333;
+}
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <h2>TASTY BITES</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Delicious Food, Delivered Fresh!</h1>
+    <p>Enjoy your favourite meals from the comfort of your home.</p>
+    <a href="#menu">
+        <button>Order Now</button>
+    </a>
+</section>
+
+<section class="menu" id="menu">
+    <h2>Our Popular Foods</h2>
+
+<h3> My cart: <span id="cart-count">0</span> items</h3>
+
+<button onclick="clearCart()">Clear Cart</button>
+
+<div id="cart-items"></div>
+
+<h3>Total: ₦<span id="total">0</span></h3>
+<h3>Delivery Fee: ₦1,000</h3>
+<h3>Grand Total: ₦<span id="grand-total">0</span></h3>
+
+    <section class="why-us">
+    <h2>Why Choose TASTY BITES?</h2>
+
+    <div class="benefits">
+        <div class="benefit">
+            <h3>🚚 Fast Delivery</h3>
+            <p>Get your favourite meals delivered conveniently.</p>
+        </div>
+
+        <div class="benefit">
+            <h3>🍲 Fresh Meals</h3>
+            <p>Enjoy delicious meals prepared with care.</p>
+        </div>
+
+        <div class="benefit">
+            <h3>📱 Easy Ordering</h3>
+            <p>Order your meals quickly through WhatsApp.</p>
+        </div>
+    </div>
+</section>
+
+<section class="reviews">
+    <h2>What Our Customers Say</h2>
+
+    <div class="review-container">
+        <div class="review-card">
+            <h3>★★★★★</h3>
+            <p>"The food is delicious and the service is excellent!"</p>
+            <strong>— Sample Customer 1</strong>
+        </div>
+
+        <div class="review-card">
+            <h3>★★★★★</h3>
+            <p>"I love the meals. Ordering is very easy!"</p>
+            <strong>— Sample Customer 2</strong>
+        </div>
+
+        <div class="review-card">
+            <h3>★★★★★</h3>
+            <p>"Fresh food and a wonderful experience."</p>
+            <strong>— Sample Customer 3</strong>
+        </div>
+    </div>
+</section>
+
+<div class="food-search">
+    <h2>Find Your Favourite Meal</h2>
+    <input
+        type="text"
+        id="foodSearch"
+        placeholder="Search food e.g. Amala, Rice, Burger..."
+    >
+</div>
+
+<div class="categories">
+    <button onclick="filterCategory('all')">All</button>
+    <button onclick="filterCategory('nigerian-meals')">Nigerian Meals</button>
+    <button onclick="filterCategory('fast-food')">Fast Food</button>
+    <button onclick="filterCategory('snacks')">Snacks</button>
+    <button onclick="filterCategory('grilled-food')">Grilled Food</button>
+    <button onclick="filterCategory('drinks')">Drinks</button>
+</div>
+<div class="sort-foods">
+    <label for="sortPrice">Sort by Price:</label>
+    <select id="sortPrice" onchange="sortFoods()">
+        <option value="default">Default Order</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+    </select>
+</div>
+<div class="foods">
+        <div class="food" data-category="fast-food">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Burger">
+            <h3>Beef Burger</h3>
+            <p>₦5,000</p>
+            <input type="number" class="quantity" value="1" min="1">
+            <button onclick="order('Beef Burger', this)">Order Now</button>
+        </div>
+
+        <div class="food" data-category="fast-food">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Pizza">
+            <h3>Pizza</h3>
+            <p>₦8,000</p>
+            <input type="number" class="quantity" value="1" min="1">
+            <button onclick="order('Pizza', this)">Order Now</button>
+        </div>
+
+        <div class="food" data-category="nigerian-meals">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500" alt="Rice">
+            <h3>Fried Rice</h3>
+            <p>₦4,000</p>
+            <input type="number" class="quantity" value="1" min="1">
+            <button onclick="order('Fried Rice', this)">Order Now</button>
+        </div>
+<div class="food" data-category="nigerian-meals">
+<img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400" alt="Jollof Rice">
+    <h3>Jollof Rice</h3>
+    <p>₦4,500</p>
+     <input type="number" class="quantity" value="1" min="1">
+    <button onclick="order('Jollof Rice', this)">Order Now</button>
+</div>
+
+<div class="food" data-category="nigerian-meals">
+<img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=400" alt="Coconut Rice">
+    <h3>Coconut Rice</h3>
+    <p>₦5,000</p>
+    <input type="number" class="quantity" value="1" min="1">
+    <button onclick="order('Coconut Rice', this)">Order Now</button>
+</div>
+<div class="food" data-categoy="nigerian-meals">
+<img
+src="https://images.squarespace-cdn.com/content/v1/614f831e90f08045038b4dae/95d80422-61c2-4bb1-9b77-1b426058ff83/Gbegiri-RECIPE.webp" alt="Nigerian Amala and Ewedu">
+    <h3>Amala and Ewedu</h3>
+    <p>₦3,500</p>
+    <input type="number" class="quantity" value="1" min="1">
+    <button onclick="order('Amala and Ewedu', this)">Order Now</button>
+</div>
+
+<div class="food" data-category="nigerian-meals">
+<img
+src="https://upload.wikimedia.org/wikipedia/commons/8/81/Pounded_Yam_and_Egusi_Soup.jpg" alt="Pounded yam and Egusi">
+    <h3>Pounded Yam and Egusi</h3>
+    <p>₦5,500</p>
+    <input type="number" class="quantity" value="1" min="1">
+    <button onclick="order('Pounded Yam and Egusi', this)">Order Now</button>
+</div>
+
+<div class="food"data-category="nigerian-meals">
+<img
+src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=400" alt="Ofada Rice">
+    <h3>Ofada Rice</h3>
+    <p>₦5,000</p>
+    <input type="number" class="quantity" value="1" min="1">
+    <button onclick="order('Ofada Rice', this)">Order Now</button>
+</div>
+<div class="food" data-category="fast-food">
+    <img src="https://cdn.shopify.com/s/files/1/0091/0593/2324/files/Crispy_Chicken_Burger.jpg?v=1738966274" alt="Chicken Burger">
+    <h3>Chicken Burger</h3>
+    <p>₦6,000</p>
+        <input type="number" class="quantity" value="1" min="1">
+    <button onclick="order('Chicken Burger', this)">Order Now</button>
+</div>
+
+<div class="food" data-category="fast-food">
+    <img
+    src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Chicken_Shawarma_Wrap_-_Lavash
+_2024-09-11.jpg" alt="Chicken Shawarma">
+    <h3>Shawarma</h3>
+    <p>₦4,500</p>
+    <input type="number" class="quantity" value="1" min="1">
+    <button onclick="order('Shawarma', this)">Order Now</button>
+</div>
+
+<div class="food" data-category="fast-food">
+   <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/NCI_Visuals_Food_Hot_Dog.jpg" alt="Hot Dog">
+    <h3>Hot Dog</h3>
+    <p>₦3,500</p>
+    <input type="number" class="quantity" value="1" min="1">
+    <button onclick="order('Hot Dog', this)">Order Now</button>
+</div>
+<div class="food" data-category="fast-food">
+<img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400" alt="Grilled Chicken">
+    <h3>Grilled Chicken</h3>
+    <p>₦7,000</p>
+    <input type="number" class="quantity" value="1" min="1">
+    <button onclick="order('Grilled Chicken', this)">Order Now</button>
+</div>
+
+<div class="food" data-category="nigerian-food">
+    <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400" alt="Suya">
+    <h3>Suya</h3>
+    <p>₦4,000</p>
+    <input type="number" class="quantity" value="1" min="1">
+    <button onclick="order('Suya', this)">Order Now</button>
+</div>
+
+<div class="food" data-category="grilled-food">
+    <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400" alt="Grilled Fish">
+    <h3>Grilled Fish</h3>
+    <p>₦8,500</p>
+    <input type="number" class="quantity" value="1" min="1">
+    <button onclick="order('Grilled Fish', this)">Order Now</button>
+</div>
+<div class="food" data-category="grilled-food">
+    <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400" alt="Barbecue Chicken">
+    <h3>Barbecue Chicken</h3>
+    <p>₦7,500</p>
+     <input type="number" class="quantity" value="1" min="1">
+    <button onclick="order('Barbecue Chicken', this)">Order Now</button>
+</div>
+
+<div class="food" data-category="snacks">
+    <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400" alt="Meat Pie">
+    <h3>Meat Pie</h3>
+    <p>₦1,500</p>
+    <input type="number" class="quantity" value="1" min="1">
+    <button onclick="order('Barbecue Chicken', this)">Order Now</button>
+</div>
+
+<div class="food" data-category="snacks">
+    <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400" alt="Puff Puff">
+    <h3>Puff-Puff</h3>
+    <p>₦1,000</p>
+    <input type="number" class="quantity" value="1" min="1">
+    <button onclick="order('Puff Puff', this)">Order Now</button>
+</div>
+
+<div class="food" data-category="snacks">
+    <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400" alt="Doughnut">
+    <h3>Doughnut</h3>
+    <p>₦1,200</p>
+    <input type="number" class="quantity" value="1" min="1">
+   <button onclick="order('Doughnut', this)">Order Now</button>
+</div>
+<div class="food" data-category="snacks">
+    <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400" alt="Samosa">
+    <h3>Samosa</h3>
+    <p>₦1,500</p>
+    <input type="number" class="quantity" value="1" min="1">
+    <button onclick="order('Samosa', this)">Order Now</button>
+</div>
+
+<div class="food" data-category="drinks">
+    <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400" alt="Bottle Water>
+    <h3>Bottled Water</h3>
+    <p>₦500</p>
+    <input type="number" class="quantity" value="1" min="1">
+    <button onclick="order('Bottled Water', this)">Order Now</button>
+</div>
+
+<div class="food" data-category="drinks">
+    <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400" alt="Coca Coca-Cola">
+    <h3>Coca-Cola</h3>
+    <p>₦800</p>
+     <input type="number" class="quantity" value="1" min="1">
+    <button onclick="order('Coca Cola', this)">Order Now</button>
+</div>
+
+<div class="food" data-category="drinks">
+    <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400" alt="orange juice">
+    <h3>Orange Juice</h3>
+    <p>₦1,500</p>
+    <input type="number" class="quantity" value="1" min="1">
+    <button onclick="order('Orange juice', this)">Order Now</button>
+</div>
+
+<div class="food" data-category="drinks">
+    <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400" alt="Smoothie">
+    <h3>Smoothie</h3>
+    <p>₦2,500</p>
+    <input type="number" class="quantity" value="1" min="1">
+   <button onclick="order('Smoothie', this)">Order Now</button>
+</div>
+    </div>
+<div class="checkout">
+    <h2>Customer Checkout</h2>
+
+    <input type="text" id="customer"
+        placeholder="Enter your full name" required>
+
+    <input type="tel" id="phone"
+        placeholder="Enter your phone number" required>
+
+    <textarea id="address"
+        placeholder="Enter your delivery address"
+        required></textarea>
+
+    <textarea
+    id="delivery-note"
+    placeholder="Delivery note (optional)"
+    ></textarea>
+    <button onclick="checkout()">Place Order</button>
+
+    <p id="message"></p>
+    <div class="order-tracking">
+    <h2>Track Your Order</h2>
+    <p>Follow the progress of your order.</p>
+
+    <div class="tracking-step" id="tracking-step-1">
+        <span>1</span>
+        <p>Order Placed</p>
+    </div>
+
+    <div class="tracking-step" id="tracking-step-2">
+        <span>2</span>
+        <p>Order Confirmed</p>
+    </div>
+
+    <div class="tracking-step" id="tracking-step-3">
+        <span>3</span>
+        <p>Preparing Food</p>
+    </div>
+
+    <div class="tracking-step" id="tracking-step-4">
+        <span>4</span>
+        <p>Out for Delivery</p>
+    </div>
+    <div class="tracking-control">
+    <label for="tracking-status">Update Order Status:</label>
+
+    <select id="tracking-status" onchange="updateTracking()">
+        <option value="1">Order Placed</option>
+        <option value="2">Order Confirmed</option>
+        <option value="3">Preparing Food</option>
+        <option value="4">Out for Delivery</option>
+    </select>
+</div>
+</div>
+</div>
+
+</section>
+
+
+<script>
+let cart = [];
+let quantities = [];
+let total = 0;
+
+let prices = {
+    "Beef Burger": 5000,
+    "Pizza": 8000,
+    "Fried Rice": 4000,
+
+    "Jollof Rice": 4500,
+    "Coconut Rice": 5000,
+    "Amala and Ewedu": 3500,
+    "Pounded Yam and Egusi": 5500,
+    "Ofada Rice": 5000,
+
+    "Chicken Burger": 6000,
+    "Shawarma": 4500,
+    "Hot Dog": 3500,
+
+    "Grilled Chicken": 7000,
+    "Suya": 4000,
+    "Grilled Fish": 8500,
+    "Barbecue Chicken": 7500,
+
+    "Meat Pie": 1500,
+    "Puff-Puff": 1000,
+    "Doughnut": 1200,
+    "Samosa": 1500,
+
+    "Bottled Water": 500,
+    "Coca-Cola": 800,
+    "Orange Juice": 1500,
+    "Smoothie": 2500
+};
+function order(food, button) {
+    let index = cart.indexOf(food);
+
+let foodCard = button.closest(".food");
+    let selectedQuantity = Number(foodCard.querySelector(".quantity").value);
+
+    if (selectedQuantity < 1 || !Number.isInteger(selectedQuantity)) {
+        alert("Please enter a valid quantity.");
+        return;
+    }
+
+    if (index !== -1) {
+        quantities[index] += selectedQuantity;
+    } else {
+        cart.push(food);
+        quantities.push(selectedQuantity);
+    }
+
+    updateCart();
+}
+function removeItem(index) {
+    cart.splice(index, 1);
+    quantities.splice(index, 1);
+
+    updateCart();
+}
+function checkout() {
+    let name = document.getElementById("customer").value.trim();
+    let phone = document.getElementById("phone").value.trim();
+    let address = document.getElementById("address").value.trim();
+   let deliveryNote = document.getElementById("delivery-note")?.value.trim() || "";
+    if (phone.trim() === "" || address.trim() === "") {
+    alert("Please enter your phone number and delivery address.");
+    return;
+}
+let validPhone = /^(0\d{10}|234\d{10}|\+234\d{10})$/.test(phone.trim());
+
+if (!validPhone) {
+    alert("Please enter a valid Nigerian phone number.");
+    return;
+}
+
+    if (cart.length === 0) {
+        alert("Please select food first!");
+        return;
+    }
+
+    if (!name || !phone || !address) {
+        alert("Please fill in all your details!");
+        return;
+    }
+
+ let deliveryFee = cart.length > 0 ? 1000 : 0;
+let grandTotal = total + deliveryFee;
+
+let message =
+    "Phone: " + phone + "\n" +
+    "Address: " + address + "/n" +
+    "Delivery Note: " + (deliveryNote.trim() || "None") +
+    "/n/n" +
+    "ORDER DETAILS:\n" +
+    cart.map((item, index) =>
+        item + " x " + quantities[index] +
+        " - ₦" + (prices[item] * quantities[index]).toLocaleString()
+    ).join("\n") +
+    "\n\nSubtotal: ₦" + total.toLocaleString() +
+    "\nDelivery Fee: ₦" + deliveryFee.toLocaleString() +
+    "\nGrand Total: ₦" + grandTotal.toLocaleString();
+
+    let whatsapp =
+        "https://wa.me/2348056065094?text=" +
+        encodeURIComponent(message);
+alert("Your order details are ready! Continue in WhatsApp to send your order.");
+
+    window.open(whatsapp, "_blank");
+}
+function updateCart() {
+    total = 0;
+
+    document.getElementById("cart-count").innerText =
+        quantities.reduce((sum, qty) => sum + qty, 0);
+
+    document.getElementById("cart-items").innerHTML =
+        cart.map((item, index) => {
+            total += prices[item] * quantities[index];
+
+            return `<p>
+                ${item} - ₦${prices[item].toLocaleString()}
+                <button onclick="changeQuantity(${index}, -1)">−</button>
+                ${quantities[index]}
+                <button onclick="changeQuantity(${index}, 1)">+</button>
+                <button onclick="removeItem(${index})">Remove</button>
+            </p>`;
+        }).join("");
+
+    document.getElementById("total").innerText =
+        total.toLocaleString();
+        document.getElementById("grand-total").innerText =
+    (total + (cart.length > 0 ? 1000 : 0)).toLocaleString();
+}
+function changeQuantity(index, amount) {
+    quantities[index] += amount;
+
+    if (quantities[index] <= 0) {
+        removeItem(index);
+    } else {
+        updateCart();
+    }
+}
+function clearCart() {
+    cart = [];
+    quantities = [];
+    updateCart();
+}
+function filterCategory(category) {
+    let foods = document.querySelectorAll(".food");
+    let buttons = document.querySelectorAll(".categories button");
+
+    foods.forEach(function(food) {
+        if (category === "all" || food.dataset.category === category) {
+            food.style.display = "block";
+        } else {
+            food.style.display = "none";
+        }
+    });
+
+    buttons.forEach(function(button) {
+        button.classList.remove("active");
+
+        if (button.getAttribute("onclick").includes(category)) {
+            button.classList.add("active");
+        }
+    });
+}
+
+function sortFoods() {
+    let container = document.querySelector(".foods");
+    let foods = Array.from(container.querySelectorAll(".food"));
+    let sortValue = document.getElementById("sortPrice").value;
+
+    foods.sort(function(a, b) {
+        let priceA = Number(a.querySelector("p").textContent.replace(/[^\d.]/g, ""));
+        let priceB = Number(b.querySelector("p").textContent.replace(/[^\d.]/g, ""));
+
+        if (sortValue === "low") return priceA - priceB;
+        if (sortValue === "high") return priceB - priceA;
+
+        return 0;
+    });
+
+    foods.forEach(function(food) {
+        container.appendChild(food);
+    });
+}
+window.updateTracking = function() {
+    let status = Number(document.getElementById("tracking-status").value);
+
+    for (let i = 1; i <= 4; i++) {
+        let step = document.getElementById("tracking-step-" + i);
+        let circle = step.querySelector("span");
+
+        if (i <= status) {
+            step.style.backgroundColor = "#fff4cc";
+            circle.style.backgroundColor = "#5C2E0B";
+            circle.textContent = "✓";
+        } else {
+            step.style.backgroundColor = "#f8f5ef";
+            circle.style.backgroundColor = "#D4AF37";
+            circle.textContent = i;
+        }
+    }
+}
+
+updateTracking();
+
+    
+        
+
+
+</script>
+
+<button class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+    ↑ Back to Top
+</button>
+
+<footer class="footer">
+    <h2>TASTY BITES</h2>
+    <p>Delicious meals, made with love.</p>
+
+    <h3>Contact Us</h3>
+    <p>WhatsApp: +234 805 606 5094</p>
+
+    <h3>Opening Hours</h3>
+    <p>Monday - Saturday: 8am - 9pm</p>
+    <p>Sunday: 10am - 8pm</p>
+
+ <div class=""social-links">
+<h3>follow TASTY BITES</h3>
+
+<a href="https://wa.me/2348056065094"
+target="_blank">WhatsApp</a>
+
+<a href="#" target="_blank">Instagram</a>
+
+<a href="#" target="_blank">Facebook</a>
+</div>   
+    <p class="copyright">
+        &copy; 2026 TASTY BITES. All rights reserved.
+    </p>
+</footer>
+
+<script>
+function searchFood() {
+    let input = document.getElementById("foodSearch").value.toLowerCase();
+    let foods = document.querySelectorAll(".food");
+
+    foods.forEach(function(food) {
+        let foodName = food.querySelector("h3").textContent.toLowerCase();
+        let selectedCategory = document.querySelector(".categories button.active");
+
+        let category = selectedCategory
+            ? selectedCategory.getAttribute("onclick").match(/'([^']+)'/)[1]
+            : "all";
+
+        let matchesSearch = foodName.includes(input);
+        let matchesCategory = category === "all" || food.dataset.category === category;
+
+        food.style.display = matchesSearch && matchesCategory ? "block" : "none";
+    });
+}
+
+document.getElementById("foodSearch").addEventListener("input", searchFood);
+</script>
+
+</body>
+</html>
